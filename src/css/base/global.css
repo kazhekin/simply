@@ -126,3 +126,30 @@
   height: 15.625rem;
   margin-top: -15rem !important;
 }
+
+/*--*/
+.text-shadow-lg{
+  text-shadow: 0 0 5px black;
+}
+.text-shadow{
+  text-shadow: 0 0 2px black;
+}
+
+
+/* adding missin dvh */
+h-dscreen	{
+  height: 100dvh;
+}
+
+details > summary {
+  cursor: help;
+}
+
+summary > address {
+  display: inline;
+}
+
+
+@view-transition {
+  navigation: auto;
+}
